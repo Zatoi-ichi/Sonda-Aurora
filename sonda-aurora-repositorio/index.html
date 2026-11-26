@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonda Aurora - Controle de Missão</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Sonda Aurora</h1>
+      <p>Colete 100% dos dados científicos sem perder a sonda.</p>
+    </header>
+
+    <section class="painel visor">
+      <div id="imagem"></div>
+      <h2 id="estado"></h2>
+      <p id="mensagem" aria-live="polite"></p>
+    </section>
+
+    <section class="painel">
+      <label>Energia <span id="v-energia"></span><progress id="energia" max="100"></progress></label>
+      <label>Temperatura <span id="v-temperatura"></span><progress id="temperatura" max="100"></progress></label>
+      <label>Integridade <span id="v-integridade"></span><progress id="integridade" max="100"></progress></label>
+      <label>Dados coletados <span id="v-dados"></span><progress id="dados" max="100"></progress></label>
+
+      <label for="modo">Modo de exploração</label>
+      <select id="modo">
+        <option value="economico">Econômico</option>
+        <option value="padrao" selected>Padrão</option>
+        <option value="turbo">Turbo</option>
+      </select>
+
+      <h3>Comandos</h3>
+      <div class="botoes">
+        <button data-acao="explorar">Explorar</button>
+        <button data-acao="recarregar">Recarregar</button>
+        <button data-acao="resfriar">Resfriar</button>
+        <button data-acao="reparar">Reparar</button>
+        <button data-acao="tempestade">Tempestade solar</button>
+      </div>
+
+      <h3>Equipamentos</h3>
+      <div class="botoes">
+        <button data-equipar="painel">Painel solar</button>
+        <button data-equipar="escudo">Escudo térmico</button>
+        <button data-equipar="antena">Antena</button>
+      </div>
+
+      <h3>Sistema</h3>
+      <div class="botoes">
+        <button id="desfazer">Desfazer</button>
+        <button id="som">Som: ligado</button>
+        <button id="reiniciar">Nova missão</button>
+      </div>
+    </section>
+
+    <section class="painel diario">
+      <h3>Diário de bordo</h3>
+      <ol id="diario" reversed></ol>
+    </section>
+  </main>
+
+  <!-- A ordem importa: cada arquivo usa o que veio antes -->
+  <script src="js/observer.js"></script>
+  <script src="js/factory.js"></script>
+  <script src="js/strategy.js"></script>
+  <script src="js/decorator.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/singleton.js"></script>
+  <script src="js/command.js"></script>
+  <script src="js/facade.js"></script>
+  <script src="js/interface.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
